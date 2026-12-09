@@ -9,7 +9,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
 
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 <body>
@@ -36,6 +35,7 @@
 
     <header id="home">
         <canvas id="math-canvas"></canvas>
+        <div id="curve-caption" class="curve-caption" aria-hidden="true"></div>
         <div class="container header-content">
             <h1></h1>
             <p>Mathematics Major | Undergraduate Student</p>
@@ -49,7 +49,7 @@
         <div class="container about-container">
     <div class="about-text">
         <h2>About Me</h2>
-        <p>I am an undergraduate student at IISER Bhopal, specializing in Mathematics. My primary research interests lie in <strong>Number Theory</strong>, <strong>Arithmetic Geometry</strong>, and <strong>Algebraic Geometric</strong>. I am keenly interested in learning about rational points on elliptic curves defined defined by \( E: y^2 = x^3 + ax + b \).</p>
+        <p>I am an undergraduate student at IISER Bhopal, specializing in Mathematics. My primary research interests lie in <strong>Number Theory</strong>, <strong>Arithmetic Geometry</strong>, and the algebraic-geometric methods underlying these areas. I have keen interest in the study of rational points on elliptic curves defined by \( E: y^2 = x^3 + ax + b \).</p>
 
         <p>While my focus is mainly theoretical, I also enjoy exploring applications of these ideas in <strong>Cryptography</strong> and <strong>Coding Theory</strong>.</p>
  
@@ -78,7 +78,7 @@
                 </div>
 
                 <div class="project-card-minimal" data-modal="modal2">
-                    <h3>Algebraic Relations Between Sine and Cosine Values</h3>
+                    <h3>Introduction to Algebra</h3>
                     <span class="arrow">&rarr;</span>
                 </div>
                 
@@ -161,55 +161,28 @@
 
         <div class="bookshelf-container">
             <div class="bookshelf">
+                <!-- To add a book: copy one book-link block, then change href, aria-label, the label text, the spine text,
+                     and the three variables (--h height, --w width, --c colour). -->
 
-                <!-- Compuatational Arithmetic Geometry -->
-                <a href="pdf/CAG.pdf" target="_blank" class="book-link">
-                    <div class="book">
-                        <div class="book-spine"></div>
-                        <div class="book-cover" style="background-color: #2e0707;">
-                            <span>CAG</span>
-                        </div>
+                <a href="pdf/CAG.pdf" target="_blank" rel="noopener" class="book-link" aria-label="Computational Arithmetic Geometry (PDF)">
+                    <span class="book-label"><strong>Computational Arithmetic Geometry</strong><small>Open PDF</small></span>
+                    <div class="book" style="--h:224px; --w:58px; --c:#6b1f2a;">
+                        <div class="book-cover"><span>CAG</span></div>
                     </div>
                 </a>
 
-                <!-- Computational Commutative Algebra -->
-                <a href="pdf/CCA.pdf" target="_blank" class="book-link">
-                    <div class="book">
-                        <div class="book-spine"></div>
-                        <div class="book-cover" style="background-color: #2e0707;">
-                            <span>CCA</span>
-                        </div>
+                <a href="pdf/CCA.pdf" target="_blank" rel="noopener" class="book-link" aria-label="Computational Commutative Algebra (PDF)">
+                    <span class="book-label"><strong>Computational Commutative Algebra</strong><small>Open PDF</small></span>
+                    <div class="book" style="--h:198px; --w:54px; --c:#1f4a45;">
+                        <div class="book-cover"><span>CCA</span></div>
                     </div>
                 </a>
-
-                <!-- Cryptography 
-                <a href="pdf/cryptography.pdf" target="_blank" class="book-link">
-                    <div class="book">
-                        <div class="book-spine"></div>
-                        <div class="book-cover" style="background-color: #440909;">
-                            <span>Cryptography</span>
-                        </div>
-                    </div>
-                </a>-->
-
-                <!-- Elliptic Curves 
-                <a href="pdf/elliptic_curves.pdf" target="_blank" class="book-link">
-                    <div class="book">
-                        <div class="book-spine"></div>
-                        <div class="book-cover" style="background-color: #440909;">
-                            <span>Elliptic Curves</span>
-                        </div>
-                    </div>
-                </a>-->
-
             </div>
-
             <div class="shelf-plank"></div>
         </div>
-
+        <p class="shelf-hint">Hover a book for its title, click to open the PDF.</p>
     </div>
 </section>
-
 
     <section id="education-skills" class="container reveal">
          <div class="education-block">
